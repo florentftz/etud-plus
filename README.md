@@ -6,7 +6,7 @@ Tes notes, ta moyenne et ton planning d'étudiant au même endroit, sur Android.
 
 **[Télécharger Étud+ pour Android (APK)](https://github.com/florentftz/etud-plus/releases/latest/download/Etud-plus.apk)**
 
-Version 1.1.4, pour Android 7 ou plus récent.
+Version 1.0.0, pour Android 7 ou plus récent.
 
 ## Installation
 
