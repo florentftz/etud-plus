@@ -31,3 +31,4 @@ Version 1.1.4, pour Android 7 ou plus récent.
 - La compatibilité avec le portail de chaque établissement n'est pas garantie.
 - Pense à exporter une sauvegarde de temps en temps (Réglages → Exporter une sauvegarde).
 - Étud+ est un projet étudiant, sans lien officiel avec les établissements.
+- Si besoin me contacter à l'adresse suivante florentf892@gmail.com 
