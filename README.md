@@ -1,17 +1,33 @@
-MesNotes2I
+# Étud+
 
-Application Android légère pour consulter ses notes, suivre sa moyenne en temps réel et afficher ses résultats directement sur l'écran d'accueil.
+Tes notes, ta moyenne et ton planning d'étudiant au même endroit, sur Android.
 
-[Télécharger la dernière version (.apk)](https://github.com/florentftz/MesNotes2I/releases/latest/download/Moyenn.apk)
+## 📥 Télécharger
 
----
+**[Télécharger Étud+ pour Android (APK)](https://github.com/florentftz/etud-plus/releases/latest/download/Etud-plus.apk)**
 
-Fonctionnalités
-Suivi des notes et moyennes : calcul automatique dès la publication d'une nouvelle note.
-Widget écran d'accueil : aperçu rapide de la moyenne et des dernières notes sans ouvrir l'application.
-Thèmes intégrés : Night, Ocean, Sunset, Mono et Terminal.
+Version 1.1.4, pour Android 7 ou plus récent.
 
-Installation sur Android
-1. Appuyez sur le lien Télécharger la dernière version (.apk) ci-dessus.
-2. Ouvrez le fichier téléchargé depuis les notifications de votre navigateur.
-3. Si Android le demande, activez Autoriser cette source puis appuyez sur Installer.
+## Installation
+
+1. Ouvre le lien ci-dessus sur ton téléphone.
+2. Ouvre le fichier téléchargé.
+3. Si Android le demande, autorise l'installation depuis ton navigateur.
+4. Lance Étud+ et connecte-toi à ton établissement, ou essaie le mode démo.
+
+## Fonctionnalités
+
+- Notes, moyennes et crédits ECTS
+- Simulation « Et si… » et objectifs
+- Planning des cours et tâches à faire
+- Minuteur Focus et widgets
+- Notifications pour les nouvelles notes et les changements de planning
+- Bilan de semestre à la façon d'un récapitulatif
+- Sauvegarde et restauration de tes données
+- Plusieurs thèmes : Glassmorphism, Liquid Glass, Spatial UI, Bento Grid, Minimalisme et d'autres
+
+## Bon à savoir
+
+- La compatibilité avec le portail de chaque établissement n'est pas garantie.
+- Pense à exporter une sauvegarde de temps en temps (Réglages → Exporter une sauvegarde).
+- Étud+ est un projet étudiant, sans lien officiel avec les établissements.
