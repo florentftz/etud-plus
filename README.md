@@ -4,9 +4,9 @@
 
 ## Télécharger
 
-**[Télécharger Étud+ pour Android (APK)](https://github.com/florentftz/etud-plus/releases/latest/download/Etud-plus-1.6.0.apk)**
+**[Télécharger Étud+ pour Android (APK)](https://github.com/florentftz/etud-plus/releases/latest/download/Etud-plus-1.2.0.apk)**
 
-- Version 1.0.2
+- Version 1.2.0
 - Android 7 ou plus récent
 
 ## Installation
@@ -32,6 +32,7 @@
 - Noter tes devoirs en une ligne, ou à la voix
 - Placer tes tâches dans tes créneaux libres
 - Joindre des PDF
+- Replanifier en un geste une tâche en retard
 
 ### Réviser
 
@@ -46,13 +47,26 @@
 
 ### Et aussi
 
-- Widget pour l'écran d'accueil
+- Widget pour l'écran d'accueil, avec les pages empilées
+- Notification du cours en direct, avec la salle
+- Accueil personnalisable comme des widgets (voir ci-dessous)
+- Sauvegarde automatique chaque semaine, dans le dossier de ton choix
 - Alertes quand une note tombe ou qu'un cours change
 - Mode « Ne pas déranger » automatique
 - Recherche dans toute l'application
 - Verrouillage par empreinte
 - Consultation sans connexion
 - Plusieurs thèmes
+- Barre d'onglets animée et petites animations (désactivables, et coupées si le téléphone réduit les mouvements)
+- « Annuler » pendant quelques secondes après la suppression d'une tâche
+
+## Personnaliser l'accueil
+
+- Appuie longuement sur une carte, puis glisse-la pour la déplacer.
+- Tire les points du cadre pour changer sa largeur ou sa hauteur.
+- Change son fond : normal, transparent ou coloré.
+- Pour l'enlever, touche « Retirer » ou glisse-la tout en haut. « + Widgets » la remet.
+- « Annuler » revient à la disposition d'avant, « Par défaut » remet celle d'origine.
 
 ## Tes données
 
@@ -63,7 +77,7 @@
 
 - L'application ne fonctionne pas forcément avec le portail de tous les établissements.
 - Exporte une sauvegarde de temps en temps (Réglages, puis « Exporter une sauvegarde »).
-- Les PDF joints ne sont pas inclus dans la sauvegarde.
+- La sauvegarde automatique inclut les PDF, pas l'export manuel. Le fichier n'est pas chiffré.
 - Étud+ est un projet étudiant, sans lien officiel avec les écoles.
 
 ## Contact
