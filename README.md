@@ -1,34 +1,71 @@
 # Étud+
 
-Tes notes, ta moyenne et ton planning d'étudiant au même endroit, sur Android.
+Étud+ est une application Android qui regroupe tes notes, ta moyenne et ton emploi du temps.
 
-## 📥 Télécharger
+## Télécharger
 
 **[Télécharger Étud+ pour Android (APK)](https://github.com/florentftz/etud-plus/releases/latest/download/Etud-plus-1.6.0.apk)**
 
-Version 1.0.2, pour Android 7 ou plus récent.
+- Version 1.0.2
+- Android 7 ou plus récent
 
 ## Installation
 
-1. Ouvre le lien ci-dessus sur ton téléphone.
-2. Ouvre le fichier téléchargé.
-3. Si Android le demande, autorise l'installation depuis ton navigateur.
-4. Lance Étud+ et connecte-toi à ton établissement, ou essaie le mode démo.
+- Ouvre le lien sur ton téléphone, puis le fichier téléchargé.
+- Si Android le demande, autorise l'installation depuis ton navigateur.
+- Connecte-toi à ton établissement, ou essaie le mode démo.
+- Tu as déjà Étud+ ? Exporte une sauvegarde avant d'installer la nouvelle version.
 
-## Fonctionnalités
+## Ce que tu peux faire avec
 
-- Notes, moyennes et crédits ECTS
-- Simulation « Et si… » et objectifs
-- Planning des cours et tâches à faire
-- Minuteur Focus et widgets
-- Notifications pour les nouvelles notes et les changements de planning
-- Bilan de semestre à la façon d'un récapitulatif
-- Sauvegarde et restauration de tes données
-- Plusieurs thèmes : Glassmorphism, Liquid Glass, Spatial UI, Bento Grid, Minimalisme et d'autres
+### Suivre tes notes
+
+- Voir ta moyenne et tes crédits ECTS
+- Régler les règles de validation comme dans ton école
+- Tester une note avec « Et si… » pour voir ce qu'elle changerait
+- Regarder ton bilan de semestre
+
+### T'organiser
+
+- Afficher ton emploi du temps à partir d'un lien iCal
+- Ajouter des séances à la main
+- Noter tes devoirs en une ligne, ou à la voix
+- Placer tes tâches dans tes créneaux libres
+- Joindre des PDF
+
+### Réviser
+
+- Lancer un minuteur Focus qui compte le temps par matière
+- Recevoir des rappels de relecture à 1, 3 et 7 jours
+- Suivre le compte à rebours avant les examens
+
+### Partager avec ta promo
+
+- Envoyer des infos par QR code ou fichier
+- Trouver un moment libre en commun avec un camarade
+
+### Et aussi
+
+- Widget pour l'écran d'accueil
+- Alertes quand une note tombe ou qu'un cours change
+- Mode « Ne pas déranger » automatique
+- Recherche dans toute l'application
+- Verrouillage par empreinte
+- Consultation sans connexion
+- Plusieurs thèmes
+
+## Tes données
+
+- Elles restent sur ton téléphone.
+- Ton mot de passe est chiffré et envoyé uniquement au portail de ton établissement.
 
 ## Bon à savoir
 
-- La compatibilité avec le portail de chaque établissement n'est pas garantie.
-- Pense à exporter une sauvegarde de temps en temps (Réglages → Exporter une sauvegarde).
-- Étud+ est un projet étudiant, sans lien officiel avec les établissements.
-- Si besoin d'aide,  me contacter à l'adresse suivante florentf892@gmail.com 
+- L'application ne fonctionne pas forcément avec le portail de tous les établissements.
+- Exporte une sauvegarde de temps en temps (Réglages, puis « Exporter une sauvegarde »).
+- Les PDF joints ne sont pas inclus dans la sauvegarde.
+- Étud+ est un projet étudiant, sans lien officiel avec les écoles.
+
+## Contact
+
+- Un problème ou une question ? Écris-moi à florentf892@gmail.com
